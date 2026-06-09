@@ -25,6 +25,7 @@ window.PHOTOS = [
   { src: 'photos/photo_2026-06-09_00-18-25.jpg',   label: 'Our favorite restaurant' },
   { src: 'photos/photo_2026-06-09_00-32-32.jpg',   label: 'Our favorite restaurant' },
   { src: 'photos/photo_2026-06-09_00-33-08.jpg',   label: 'Our favorite restaurant' },
+  { src: 'photos/IMG_7522.JPG', label: 'A beautiful memory' },
   //
   // Keep adding as many as you want:
   // { src: 'photos/photo5.jpg',   label: 'Caption here' },
@@ -32,19 +33,19 @@ window.PHOTOS = [
 
 window.VIDEOS = [
   // Add your videos here — examples:
-   { src: 'videos/IMG_0395.mp4',    label: 'A beautiful memory' },
-   { src: 'videos/IMG_0400.mp4',    label: 'A beautiful memory' },
-   { src: 'videos/IMG_0402.mp4',    label: 'A beautiful memory' },
-   { src: 'videos/IMG_0411.mp4',    label: 'A beautiful memory' },
-   { src: 'videos/IMG_0416.mp4',    label: 'A beautiful memory' },
-   { src: 'videos/IMG_0417.mp4',    label: 'A beautiful memory' },
-   { src: 'videos/IMG_0418.mp4',    label: 'A beautiful memory' },
-   { src: 'videos/IMG_1266.mp4',    label: 'A beautiful memory' },
+   { src: 'videos/IMG_0395.MP4',    label: 'A beautiful memory' },
+   { src: 'videos/IMG_0400.MP4',    label: 'A beautiful memory' },
+   { src: 'videos/IMG_0402.MP4',    label: 'A beautiful memory' },
+   { src: 'videos/IMG_0411.MP4',    label: 'A beautiful memory' },
+   { src: 'videos/IMG_0416.MP4',    label: 'A beautiful memory' },
+   { src: 'videos/IMG_0417.MP4',    label: 'A beautiful memory' },
+   { src: 'videos/IMG_0418.MP4',    label: 'A beautiful memory' },
+   { src: 'videos/IMG_1266.MP4',    label: 'A beautiful memory' },
    { src: 'videos/IMG_8135.mp4',    label: 'A beautiful memory' },
    { src: 'videos/IMG_8137.mp4',    label: 'A beautiful memory' },
-   { src: 'videos/IMG_8782.mp4',    label: 'A beautiful memory' },
-   { src: 'videos/IMG_8783.mp4',    label: 'A beautiful memory' },
-   { src: 'videos/IMG_8790.mp4',    label: 'A beautiful memory' },
+   { src: 'videos/IMG_8782.MP4',    label: 'A beautiful memory' },
+   { src: 'videos/IMG_8783.MP4',    label: 'A beautiful memory' },
+   { src: 'videos/IMG_8790.MP4',    label: 'A beautiful memory' },
    { src: 'videos/IMG_8919.mp4',    label: 'A beautiful memory' },
   // { src: 'videos/reel.mp4',     label: 'Our highlight reel' },
 ];
